@@ -1,0 +1,8 @@
+{
+  "name": "sketchy",
+  "displayName": "Sketchy",
+  "version": "1.0.0",
+  "description": "Find Sketchy lessons, cases, and sketch symbols for medical, PA, NP, and MCAT study, and turn a sketch's symbols into Anki or Quizlet flashcards.",
+  "author": { "name": "Sketchy", "url": "https://www.sketchy.com" },
+  "homepage": "https://www.sketchy.com"
+}

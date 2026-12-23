@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sketchy": {
+      "url": "https://cortex-api.sketchy.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}

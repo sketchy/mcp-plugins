@@ -1,0 +1,29 @@
+{
+  "author": {
+    "name": "Sketchy"
+  },
+  "description": "Sketchy is a visual learning platform trusted by medical, PA, NP, and MCAT students. This connector gives you direct access to Sketchy's full lesson and case library so you can find exactly what you need and jump straight into studying.\n\nWhat you can do:\n\nFind the sketch that teaches a concept: \"How does Sketchy teach beta-lactam antibiotics?\"\nDecode a symbol: \"What does the golden staff mean in the S. aureus sketch?\"\nZero in on weak spots: \"I missed hyperkalemia EKG changes on my practice test. Which sketch covers it?\"\nPractice on real presentations: \"Find me a Sketchy Case with a patient in DKA.\"\nPlan your study schedule: \"I have a pharmacology exam in 3 weeks, what should I watch and in what order?\"\nMap your syllabus: \"Make a study schedule of Sketchy lessons that aligns to this course syllabus\"\n\n\nThe connector searches across all Sketchy content, including Microbiology, Pharmacology, Pathophysiology, Internal Medicine, Surgery, Pediatrics, OB/GYN, Psychiatry, and more. Results include cover images, chapter context, and direct links that open in Sketchy (sign-in required to watch). Supported programs: Medical (Step 1/Step 2), PA, NP, and MCAT.\n\nNote: This is a read-only connector. It helps you find and navigate to Sketchy content, but you'll need a Sketchy account to access the linked content.",
+  "interface": {
+    "capabilities": [],
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "Explain the complement pathway and show me the Sketchy lesson",
+      "Build me a 4-week cardiology study plan with Sketchy lessons for each topic",
+      "What sketch has someone in a desert with a golden staff?"
+    ],
+    "developerName": "Sketchy",
+    "displayName": "Sketchy Medical",
+    "longDescription": "Sketchy is a visual learning platform trusted by medical, PA, NP, and MCAT students. This connector gives you direct access to Sketchy's full lesson and case library so you can find exactly what you need and jump straight into studying.\n\nWhat you can do:\n\nFind the sketch that teaches a concept: \"How does Sketchy teach beta-lactam antibiotics?\"\nDecode a symbol: \"What does the golden staff mean in the S. aureus sketch?\"\nZero in on weak spots: \"I missed hyperkalemia EKG changes on my practice test. Which sketch covers it?\"\nPractice on real presentations: \"Find me a Sketchy Case with a patient in DKA.\"\nPlan your study schedule: \"I have a pharmacology exam in 3 weeks, what should I watch and in what order?\"\nMap your syllabus: \"Make a study schedule of Sketchy lessons that aligns to this course syllabus\"\n\n\nThe connector searches across all Sketchy content, including Microbiology, Pharmacology, Pathophysiology, Internal Medicine, Surgery, Pediatrics, OB/GYN, Psychiatry, and more. Results include cover images, chapter context, and direct links that open in Sketchy (sign-in required to watch). Supported programs: Medical (Step 1/Step 2), PA, NP, and MCAT.\n\nNote: This is a read-only connector. It helps you find and navigate to Sketchy content, but you'll need a Sketchy account to access the linked content.",
+    "privacyPolicyURL": "https://www.sketchy.com/privacy",
+    "shortDescription": "Search Sketchy's library",
+    "supportURL": "https://help.sketchy.com",
+    "termsOfServiceURL": "https://www.sketchy.com/terms",
+    "websiteURL": "https://www.sketchy.com",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  },
+  "name": "app-6a8f56567d0c8191bdd5a68509c7465d",
+  "version": "1.1.0",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
